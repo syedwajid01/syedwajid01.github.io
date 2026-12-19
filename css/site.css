@@ -254,6 +254,8 @@ main:focus { outline: none; }
 .entry__title { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.5; }
 .entry__title a { text-decoration: none; }
 .entry__title a:hover { color: var(--accent); }
+.entry__text a { color: var(--text); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.entry__text a:hover { text-decoration-color: currentColor; }
 .entry__text { margin: 6px 0 0; color: var(--text-2); font-size: 0.9375rem; }
 .entry__steps { list-style: none; margin: 6px 0 0; padding: 0; color: var(--text-2); }
 .entry__steps li { display: flex; gap: 10px; padding: 1px 0; }
@@ -261,7 +263,39 @@ main:focus { outline: none; }
 .entry__points { margin: 12px 0 0; padding-left: 1.1em; color: var(--text-2); font-size: 0.9375rem; }
 .entry__points li { margin: 0 0 6px; padding-left: 2px; }
 .entry__points li::marker { color: var(--text-3); }
-.entry--quiet .entry__title { color: var(--text-2); font-weight: 400; }
+.entry__logo {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin: 0 10px 0 0;
+  vertical-align: -4px;
+  border-radius: 5px;
+}
+
+/* Skills & education */
+.skills { margin: 0; border-top: 1px solid var(--line); }
+.skills__row {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  gap: 6px 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.skills dt { padding-top: 3px; color: var(--text-3); font-size: 0.8125rem; font-weight: 500; }
+.skills dd { margin: 0; }
+.skills .chips { margin: 0; }
+.subsection__title {
+  margin: 48px 0 16px;
+  color: var(--text-3);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.entry--edu { padding: 0; border: 0; }
+@media (max-width: 560px) {
+  .skills__row { grid-template-columns: 1fr; }
+}
 
 .chips { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .chips li {

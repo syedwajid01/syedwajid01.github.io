@@ -12,7 +12,7 @@ It's a static site with no build step. Push to `master` and Pages serves the rep
 | `css/site.css` | Layout and theme. Light by default, dark follows the visitor's OS setting |
 | `js/backdrop.js` | Background that alternates between two looks on each visit: a growing tree and a rippling dot field. Add `?bg=tree` or `?bg=dots` to the URL to preview one |
 | `js/main.js` | Highlights the current section in the left-hand navigation |
-| `images/` | OU Notes screenshot, social preview image (`og.png`) and icons |
+| `images/` | OU Notes screenshot, social preview image (`og.png`), icons and app logos (`logos/`) |
 | `flutter_service_worker.js` | Removes the service worker left by the old Flutter app so returning visitors see this site |
 
 ## Editing content

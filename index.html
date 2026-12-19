@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="css/site.css?v=5">
+  <link rel="stylesheet" href="css/site.css?v=7">
 
   <script type="application/ld+json">
   {
@@ -69,6 +69,7 @@
             <li><a href="#work" data-toc><span class="toc__num">03</span><span class="toc__line" aria-hidden="true"></span>Selected work</a></li>
             <li><a href="#open-source" data-toc><span class="toc__num">04</span><span class="toc__line" aria-hidden="true"></span>Open source</a></li>
             <li><a href="#projects" data-toc><span class="toc__num">05</span><span class="toc__line" aria-hidden="true"></span>Projects</a></li>
+            <li><a href="#skills" data-toc><span class="toc__num">06</span><span class="toc__line" aria-hidden="true"></span>Skills</a></li>
           </ol>
         </nav>
       </div>
@@ -126,8 +127,8 @@
           <li class="entry">
             <p class="entry__date mono">May 2026 — Now</p>
             <div class="entry__body">
-              <h3 class="entry__title">Software Engineer II · <a href="https://www.microsoft.com/microsoft-365/copilot" target="_blank" rel="noopener">Microsoft</a></h3>
-              <p class="entry__text">Mobile developer on the Microsoft 365 Copilot app for Android and iOS.</p>
+              <h3 class="entry__title"><img class="entry__logo" src="images/logos/m365-copilot.png" width="20" height="20" alt="">Software Engineer II · Microsoft</h3>
+              <p class="entry__text">Mobile developer on the <a href="https://play.google.com/store/apps/details?id=com.microsoft.office.officehubrow" target="_blank" rel="noopener">Microsoft 365 Copilot</a> app for Android and iOS.</p>
               <ul class="chips" aria-label="Technologies"><li>Android</li><li>iOS</li><li>Microsoft 365 Copilot</li></ul>
             </div>
           </li>
@@ -135,7 +136,7 @@
           <li class="entry">
             <p class="entry__date mono">Sep 2022 — Apr 2026</p>
             <div class="entry__body">
-              <h3 class="entry__title">Samsung R&amp;D Institute India · Samsung Internet</h3>
+              <h3 class="entry__title"><img class="entry__logo" src="images/logos/samsung-internet.png" width="20" height="20" alt="">Samsung R&amp;D Institute India · <a href="https://play.google.com/store/apps/details?id=com.sec.android.app.sbrowser" target="_blank" rel="noopener">Samsung Internet</a></h3>
               <ul class="entry__steps mono" aria-label="Titles held">
                 <li>Lead Engineer <span>Feb — Apr 2026</span></li>
                 <li>Senior Engineer <span>Mar 2024 — Feb 2026</span></li>
@@ -171,12 +172,6 @@
             </div>
           </li>
 
-          <li class="entry entry--quiet">
-            <p class="entry__date mono">2018 — 2022</p>
-            <div class="entry__body">
-              <h3 class="entry__title">B.E. Computer Science · Osmania University</h3>
-            </div>
-          </li>
         </ol>
       </section>
 
@@ -233,7 +228,7 @@
             <h3 class="work__title"><a class="arrow-link" href="https://ounotes.com/" target="_blank" rel="noopener">OU Notes</a></h3>
             <p class="work__meta mono">Flutter · Firebase · 2020 — Now</p>
             <p class="work__text">An open-source app where Osmania University students find and share notes, question papers and syllabi. It covers 300+ subjects and 3,000+ documents, and has passed <strong>50,000 downloads</strong>.</p>
-            <p class="feature__links"><a class="arrow-link" href="https://github.com/AbdulMalikDev/ounotes" target="_blank" rel="noopener">Source on GitHub</a></p>
+            <p class="feature__links"><a class="arrow-link" href="https://github.com/buildwithmalik/ounotes" target="_blank" rel="noopener">Source on GitHub</a></p>
           </div>
         </article>
 
@@ -249,18 +244,53 @@
         </ul>
       </section>
 
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <h2 class="section__title" id="skills-title">Skills</h2>
+        <dl class="skills">
+          <div class="skills__row">
+            <dt>Languages</dt>
+            <dd><ul class="chips"><li>C++</li><li>Java</li><li>Python</li><li>JavaScript</li><li>Dart</li><li>SQL</li></ul></dd>
+          </div>
+          <div class="skills__row">
+            <dt>Platforms</dt>
+            <dd><ul class="chips"><li>Android</li><li>iOS</li><li>Chromium</li><li>Flutter</li><li>Firebase</li><li>Azure</li></ul></dd>
+          </div>
+          <div class="skills__row">
+            <dt>AI</dt>
+            <dd><ul class="chips"><li>LLM-based systems</li><li>Agentic workflows</li><li>MCP</li></ul></dd>
+          </div>
+          <div class="skills__row">
+            <dt>Web &amp; tools</dt>
+            <dd><ul class="chips"><li>React</li><li>Node.js</li><li>Git</li><li>JUnit</li><li>Mockito</li></ul></dd>
+          </div>
+          <div class="skills__row">
+            <dt>Foundations</dt>
+            <dd><ul class="chips"><li>Data structures &amp; algorithms</li><li>Object-oriented design</li><li>Design patterns</li></ul></dd>
+          </div>
+        </dl>
+
+        <h3 class="subsection__title">Education</h3>
+        <div class="entry entry--edu">
+          <p class="entry__date mono">2018 — 2022</p>
+          <div class="entry__body">
+            <h4 class="entry__title">B.E. Computer Science · Osmania University</h4>
+            <p class="entry__text">Hyderabad, India</p>
+          </div>
+        </div>
+      </section>
+
       <footer class="footer">
         <p class="footer__cta">Want to talk about AI agents, browsers or mobile apps? <a class="arrow-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=syedwajid3399@gmail.com" target="_blank" rel="noopener">Send me an email</a></p>
         <div class="footer__bottom">
           <p>© <span data-year>2026</span> Syed Wajid · Hyderabad, India</p>
           <a class="footer__top" href="#top">Back to top ↑</a>
         </div>
-        <p class="footer__credit">Built by hand with HTML, CSS and a little JavaScript. Icons from Solar (CC BY 4.0) and Material Design Icons.</p>
+        <p class="footer__credit">Built by hand with HTML, CSS and a little JavaScript. Icons from Solar (CC BY 4.0) and Material Design Icons. App icons belong to Microsoft and Samsung.</p>
       </footer>
     </main>
   </div>
 
-  <script src="js/backdrop.js?v=5" defer></script>
-  <script src="js/main.js?v=5" defer></script>
+  <script src="js/backdrop.js?v=7" defer></script>
+  <script src="js/main.js?v=7" defer></script>
 </body>
 </html>
