@@ -1,45 +1,266 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Syed Wajid · Software Engineer</title>
+  <meta name="description" content="Syed Wajid is a software engineer who builds AI apps and agents for mobile and the web. Mobile engineer (Android and iOS) on Microsoft 365 Copilot; previously Samsung Internet and 15+ Chromium patches.">
+  <meta name="author" content="Syed Wajid">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafaf9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://syedwajid01.github.io/">
 
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Syed Wajid">
+  <meta property="og:title" content="Syed Wajid · Software Engineer">
+  <meta property="og:description" content="I build AI apps and agents for mobile and the web. Mobile engineer on Microsoft 365 Copilot; previously Samsung Internet and Chromium.">
+  <meta property="og:url" content="https://syedwajid01.github.io/">
+  <meta property="og:image" content="https://syedwajid01.github.io/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Syed Wajid, Software Engineer.">
+  <meta name="twitter:card" content="summary_large_image">
 
-    Fore more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-  -->
-  <base href="/">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/site.css?v=5">
 
-  <!-- iOS meta tags & icons -->
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="dsa">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>dsa</title>
-  <link rel="manifest" href="manifest.json">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Syed Wajid",
+    "url": "https://syedwajid01.github.io/",
+    "jobTitle": "Software Engineer II",
+    "worksFor": { "@type": "Organization", "name": "Microsoft" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Osmania University" },
+    "knowsAbout": ["AI agents", "Chromium", "Android", "C++", "Java", "Flutter"],
+    "sameAs": [
+      "https://www.linkedin.com/in/syedwajid01/",
+      "https://github.com/syedwajid01"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <!-- This script installs service_worker.js to provide PWA functionality to
-       application. For more information, see:
-       https://developers.google.com/web/fundamentals/primers/service-workers -->
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('flutter-first-frame', function () {
-        navigator.serviceWorker.register('flutter_service_worker.js?v=1925822058');
-      });
-    }
-  </script>
-  <script src="main.dart.js" type="application/javascript"></script>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <canvas class="backdrop" aria-hidden="true" data-backdrop></canvas>
+
+  <div class="layout">
+    <!-- Left: identity -------------------------------------------------- -->
+    <header class="intro">
+      <div class="intro__top">
+        <a class="signature" href="#top" aria-label="Syed Wajid, back to top">
+          <svg viewBox="0 0 120 72" aria-hidden="true"><path pathLength="1" d="M6 56 C16 47 26 33 30 21 C32 15 27 14 24 18 C19 25 22 32 28 37 C35 43 34 53 26 58 C19 62 11 58 15 52 C19 46 33 42 41 28 C40 46 41 58 47 58 C52 58 56 48 59 30 C58 48 62 58 68 58 C76 58 82 42 82 26 C82 31 86 34 92 33 C101 31 109 28 116 23"/></svg>
+        </a>
+        <h1 class="intro__name"><a href="#top"><span class="sr-only">Syed Wajid</span><span class="name" aria-hidden="true"><span class="name__ch" style="--c:0">S</span><span class="name__ch" style="--c:1">y</span><span class="name__ch" style="--c:2">e</span><span class="name__ch" style="--c:3">d</span><span class="name__gap"> </span><span class="name__ch" style="--c:5">W</span><span class="name__ch" style="--c:6">a</span><span class="name__ch" style="--c:7">j</span><span class="name__ch" style="--c:8">i</span><span class="name__ch" style="--c:9">d</span></span></a></h1>
+        <p class="intro__role enter" style="--i:1">Software Engineer II at Microsoft</p>
+        <p class="intro__tagline enter" style="--i:2">I build AI apps and agents for mobile and the web.</p>
+
+        <nav class="toc enter" style="--i:3" aria-label="Sections">
+          <ol>
+            <li><a href="#about" data-toc><span class="toc__num">01</span><span class="toc__line" aria-hidden="true"></span>About</a></li>
+            <li><a href="#experience" data-toc><span class="toc__num">02</span><span class="toc__line" aria-hidden="true"></span>Experience</a></li>
+            <li><a href="#work" data-toc><span class="toc__num">03</span><span class="toc__line" aria-hidden="true"></span>Selected work</a></li>
+            <li><a href="#open-source" data-toc><span class="toc__num">04</span><span class="toc__line" aria-hidden="true"></span>Open source</a></li>
+            <li><a href="#projects" data-toc><span class="toc__num">05</span><span class="toc__line" aria-hidden="true"></span>Projects</a></li>
+          </ol>
+        </nav>
+      </div>
+
+      <ul class="links enter" style="--i:4" aria-label="Elsewhere">
+        <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=syedwajid3399@gmail.com" target="_blank" rel="noopener" aria-label="Email me (opens Gmail)">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M10 20H14C17.7712 20 19.6569 20 20.8284 18.8284C22 17.6569 22 15.7712 22 12C22 8.22876 22 6.34315 20.8284 5.17157C19.6569 4 17.7712 4 14 4H10C6.22876 4 4.34315 4 3.17157 5.17157C2 6.34315 2 8.22876 2 12C2 15.7712 2 17.6569 3.17157 18.8284C4.34315 20 6.22876 20 10 20Z"/><path d="M6 8L8.1589 9.79908C9.99553 11.3296 10.9139 12.0949 12 12.0949C13.0861 12.0949 14.0045 11.3296 15.8411 9.79908L18 8"/></g></svg>
+          <span>Email</span></a></li>
+        <li><a href="https://www.linkedin.com/in/syedwajid01/" target="_blank" rel="noopener me">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93zM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37z"/></svg>
+          <span>LinkedIn</span></a></li>
+        <li><a href="https://github.com/syedwajid01" target="_blank" rel="noopener me">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2"/></svg>
+          <span>GitHub</span></a></li>
+        <li><a href="https://chromium-review.googlesource.com/q/owner:syed.wajid@samsung.com+status:merged" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3.6"/><path stroke-linecap="round" d="M12 8.4h9.2M8.9 13.8L4.3 5.9M15.1 13.8l-4.6 8"/></g></svg>
+          <span>Chromium</span></a></li>
+      </ul>
+    </header>
+
+    <!-- Right: content -------------------------------------------------- -->
+    <main class="content" id="content" tabindex="-1">
+      <span id="top" class="anchor-top" aria-hidden="true"></span>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <h2 class="section__title" id="about-title">About</h2>
+        <div class="prose enter" style="--i:2">
+          <p>
+            I’m a software engineer with 4+ years of experience building fast, reliable and
+            user-focused products across mobile, browsers and backend systems. Today I work on the
+            <strong>Microsoft 365 Copilot</strong> mobile app for Android and iOS.
+          </p>
+          <p>
+            Previously, at Samsung R&amp;D Institute India, I shipped cross-platform features for
+            <strong>Samsung Internet</strong>, including its AI browser agent, and upstreamed
+            <a href="#open-source">15+ patches to Chromium</a> that improved performance,
+            compatibility and stability.
+          </p>
+          <p>
+            Beyond work, I like building products end to end.
+            <a href="https://ounotes.com/" target="_blank" rel="noopener">OU Notes</a>, a study app for
+            Osmania University students, has passed 50,000 downloads.
+          </p>
+          <p>
+            I care about technology that makes a real difference, and I keep learning through
+            collaboration, open source and hands-on product work.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="experience" aria-labelledby="experience-title">
+        <h2 class="section__title" id="experience-title">Experience</h2>
+
+        <ol class="entries">
+          <li class="entry">
+            <p class="entry__date mono">May 2026 — Now</p>
+            <div class="entry__body">
+              <h3 class="entry__title">Software Engineer II · <a href="https://www.microsoft.com/microsoft-365/copilot" target="_blank" rel="noopener">Microsoft</a></h3>
+              <p class="entry__text">Mobile developer on the Microsoft 365 Copilot app for Android and iOS.</p>
+              <ul class="chips" aria-label="Technologies"><li>Android</li><li>iOS</li><li>Microsoft 365 Copilot</li></ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry__date mono">Sep 2022 — Apr 2026</p>
+            <div class="entry__body">
+              <h3 class="entry__title">Samsung R&amp;D Institute India · Samsung Internet</h3>
+              <ul class="entry__steps mono" aria-label="Titles held">
+                <li>Lead Engineer <span>Feb — Apr 2026</span></li>
+                <li>Senior Engineer <span>Mar 2024 — Feb 2026</span></li>
+                <li>Engineer <span>Sep 2022 — Feb 2024</span></li>
+              </ul>
+              <ul class="entry__points">
+                <li>Built cross-platform features for <strong>Samsung Internet Agent</strong> on mobile and desktop, including MCP integration, history-based personalization and LLM-driven browsing workflows.</li>
+                <li>Made DOM extraction for the agent <strong>40% faster</strong> by moving it from an extension into native browser code.</li>
+                <li>Built DOM sanitization and screenshot masking so personal data is removed before page content reaches an LLM.</li>
+                <li>Built image context-menu features for text extraction and object capture. Barcode detection made eSIM activation and Samsung Pay boarding-pass setup <strong>30% faster</strong>.</li>
+                <li>Led the stylus handwriting-to-text integration, aligned with Chromium so future upstream merges stay simple.</li>
+                <li>Improved the input module’s text selection and multi-input behavior, cutting user-reported issues by <strong>50%</strong> and raising its unit test coverage by 40%.</li>
+              </ul>
+              <ul class="chips" aria-label="Technologies"><li>C++</li><li>Java</li><li>Chromium</li><li>Android</li><li>LLMs</li><li>MCP</li></ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry__date mono">Apr — Sep 2022</p>
+            <div class="entry__body">
+              <h3 class="entry__title">Associate Consultant · Applied Information Sciences</h3>
+              <p class="entry__text">Diagnosed failing data pipelines with partner teams, and improved alerting and monitoring to cut redundant alerts by 20%.</p>
+              <ul class="chips" aria-label="Technologies"><li>Azure</li><li>Data pipelines</li></ul>
+            </div>
+          </li>
+
+          <li class="entry">
+            <p class="entry__date mono">Aug 2020 — Dec 2021</p>
+            <div class="entry__body">
+              <h3 class="entry__title">SDE Intern · Acadpal</h3>
+              <p class="entry__text">Built and launched Acadpal’s Android and iOS app on my own, from architecture to Figma-accurate UI. Moved it to Bloc and null safety. Acadpal was selected for Y&nbsp;Combinator’s Winter 2021 batch.</p>
+              <ul class="chips" aria-label="Technologies"><li>Flutter</li><li>Dart</li><li>REST</li></ul>
+            </div>
+          </li>
+
+          <li class="entry entry--quiet">
+            <p class="entry__date mono">2018 — 2022</p>
+            <div class="entry__body">
+              <h3 class="entry__title">B.E. Computer Science · Osmania University</h3>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <h2 class="section__title" id="work-title">Selected work</h2>
+        <p class="section__intro">Highlights from Samsung Internet.</p>
+
+        <ul class="works">
+          <li class="work">
+            <h3 class="work__title">Samsung Internet Agent</h3>
+            <p class="work__meta mono">AI agent · Android &amp; Windows</p>
+            <p class="work__text">Began as a “Browse for me” prototype and grew into the browser’s AI agent, now called Ask AI. I worked on how the agent reads a page: native DOM extraction, masking personal data before it reaches the model, and filtering ads out of the DOM to cut tokens.</p>
+          </li>
+          <li class="work">
+            <h3 class="work__title">Stylus handwriting</h3>
+            <p class="work__meta mono">Chromium · Android</p>
+            <p class="work__text">Write into any web text field with an S&nbsp;Pen. I integrated it into Samsung Internet across old and new designs, and fixed iframe, focus and IME lifecycle issues upstream in Chromium.</p>
+          </li>
+          <li class="work">
+            <h3 class="work__title">Capture selected area</h3>
+            <p class="work__meta mono">Samsung Internet for Windows</p>
+            <p class="work__text">Select a region of a page and capture it. I built the prototype and took it through to release on Windows.</p>
+          </li>
+          <li class="work">
+            <h3 class="work__title">Image actions and barcodes</h3>
+            <p class="work__meta mono">Android</p>
+            <p class="work__text">Long-press an image to extract text, capture an object or act on a barcode: open a link, add a contact or add a calendar event. Covers eSIM and boarding-pass flows.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="open-source" aria-labelledby="oss-title">
+        <h2 class="section__title" id="oss-title">Open source</h2>
+        <p class="section__intro">15+ merged Chromium patches, mostly making stylus handwriting more reliable for every Chromium browser on Android.</p>
+
+        <ul class="changes">
+          <li><a href="https://chromium-review.googlesource.com/c/chromium/src/+/7089454" target="_blank" rel="noopener"><span class="mono">2025</span><span>Set stylus handwriting enabled flag when input connection is created</span></a></li>
+          <li><a href="https://chromium-review.googlesource.com/c/chromium/src/+/5445321" target="_blank" rel="noopener"><span class="mono">2024</span><span>Use the visible-password input type when a password is shown</span></a></li>
+          <li><a href="https://chromium-review.googlesource.com/c/chromium/src/+/5124965" target="_blank" rel="noopener"><span class="mono">2024</span><span>Start Android stylus handwriting after the edit element is focused</span></a></li>
+          <li><a href="https://chromium-review.googlesource.com/c/chromium/src/+/4569961" target="_blank" rel="noopener"><span class="mono">2023</span><span>Correct frame selection for stylus handwriting inside iframes</span></a></li>
+          <li><a href="https://chromium-review.googlesource.com/c/chromium/src/+/4199787" target="_blank" rel="noopener"><span class="mono">2023</span><span>Stop propagating the SysRq key event (my first patch)</span></a></li>
+        </ul>
+        <p class="more"><a class="arrow-link" href="https://chromium-review.googlesource.com/q/owner:syed.wajid@samsung.com+status:merged" target="_blank" rel="noopener">All changes on Chromium Gerrit</a></p>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 class="section__title" id="projects-title">Projects</h2>
+
+        <article class="feature">
+          <a class="feature__media" href="https://ounotes.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="images/ounotes.jpg" width="1440" height="900" loading="lazy" decoding="async" alt="">
+          </a>
+          <div class="feature__body">
+            <h3 class="work__title"><a class="arrow-link" href="https://ounotes.com/" target="_blank" rel="noopener">OU Notes</a></h3>
+            <p class="work__meta mono">Flutter · Firebase · 2020 — Now</p>
+            <p class="work__text">An open-source app where Osmania University students find and share notes, question papers and syllabi. It covers 300+ subjects and 3,000+ documents, and has passed <strong>50,000 downloads</strong>.</p>
+            <p class="feature__links"><a class="arrow-link" href="https://github.com/AbdulMalikDev/ounotes" target="_blank" rel="noopener">Source on GitHub</a></p>
+          </div>
+        </article>
+
+        <ul class="works works--compact">
+          <li class="work">
+            <h3 class="work__title"><a class="arrow-link" href="https://github.com/syedwajid01/JavaLLDCheatsheet" target="_blank" rel="noopener">Java LLD Cheat Sheet</a></h3>
+            <p class="work__text">Quick revision for low-level design: design patterns, SOLID and OOP.</p>
+          </li>
+          <li class="work">
+            <h3 class="work__title"><a class="arrow-link" href="https://github.com/syedwajid01/Swachh-Companion" target="_blank" rel="noopener">Swachh Companion</a></h3>
+            <p class="work__text">Classifies waste as biodegradable or not.</p>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <p class="footer__cta">Want to talk about AI agents, browsers or mobile apps? <a class="arrow-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=syedwajid3399@gmail.com" target="_blank" rel="noopener">Send me an email</a></p>
+        <div class="footer__bottom">
+          <p>© <span data-year>2026</span> Syed Wajid · Hyderabad, India</p>
+          <a class="footer__top" href="#top">Back to top ↑</a>
+        </div>
+        <p class="footer__credit">Built by hand with HTML, CSS and a little JavaScript. Icons from Solar (CC BY 4.0) and Material Design Icons.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="js/backdrop.js?v=5" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
